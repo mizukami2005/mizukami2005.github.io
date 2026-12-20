@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ラベルシート工房におけるアプリデータ、利用状況の計測、お問い合わせ情報の取り扱いについて。">
+  <meta name="description" content="「ラベルシート工房」で端末に保存する情報と、利用状況の分析や購入管理などのため外部に送信する情報について説明します。">
   <title>プライバシーポリシー | ラベルシート工房</title>
   <style>
     * {
@@ -90,12 +90,21 @@
       outline-offset: 3px;
     }
 
-    .editable {
-      padding: 0.1em 0.25em;
-      border-radius: 0.2em;
-      background: #ffedb3;
-      color: #493500;
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem 1.2rem;
+      margin-top: 1rem;
     }
+
+    h2 {
+      scroll-margin-top: 1rem;
+      border-left: .23rem solid #3453ba;
+      padding-left: .65rem;
+    }
+
+    footer { font-size: .92rem; }
+    @media print { nav { display: none; } }
 
     footer {
       margin-top: 1.75rem;
@@ -127,27 +136,52 @@
     <header>
       <p class="app-name">ラベルシート工房</p>
       <h1>プライバシーポリシー</h1>
+      <p>「ラベルシート工房」で端末に保存する情報と、利用状況の分析や購入管理などのため外部に送信する情報について説明します。</p>
+      <nav aria-label="主な項目">
+        <a href="#local-data">作品と入力内容</a>
+        <a href="#analytics">利用状況</a>
+        <a href="#subscriptions">購入管理</a>
+        <a href="#ads">広告</a>
+        <a href="#retention">データの削除</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
     </header>
-
-    <p>本ポリシーは、iOS・Android向けアプリ「ラベルシート工房」と、アプリに関する問い合わせ窓口での情報の取り扱いを説明します。</p>
-
     <section aria-labelledby="local-data">
       <h2 id="local-data">ラベルや画像の保存・出力</h2>
       <p>ラベルに入力した文字、取り込んだ画像、レイアウト、手動で登録した用紙の寸法などは、作成・編集のため端末内のアプリ領域に保存します。写真を利用するときは、端末の写真選択画面で選んだ画像を取り込みます。</p>
+      <p>「文章でデザイン案を作る」では、入力した文章を端末内の辞書とルールで処理します。デザイン案の生成のために文章を外部の生成AIサービスに送ることはありません。無料利用の回数は端末内に保存し、利用制限の判定に使います。</p>
       <p>印刷やPDFの保存・共有を選ぶと、生成したPDFを端末の印刷・共有機能に渡します。選択したプリンター、共有先のアプリやサービスでの取り扱いは、共有先の設定やポリシーに従います。</p>
     </section>
 
-    <section aria-labelledby="analytics">
-      <h2 id="analytics">アプリの利用状況の計測</h2>
-      <p>使い方の傾向や機能の問題を把握し、用紙・テンプレートの追加や操作・PDF出力の改善に役立てるため、アプリの起動時からGoogle Analytics for Firebaseを利用します。計測データの送信先はGoogleです。</p>
-      <ul>
-        <li>SDKは、起動・セッション・利用時間、アプリやOSのバージョン、端末の機種、アプリのインストール単位の識別子などを収集します。Google Analyticsは、通信時のIPアドレスをもとにおおよその地域を推定します。</li>
-        <li>アプリは用紙検索の結果の有無、ラベルの作成・配置、使用したテンプレート、印刷位置補正の操作、PDF生成の方法・成否、フォームを開いたことなどを記録します。内蔵用紙についてはカタログのメーカー名と公開品番を記録し、手動登録用紙については種別を記録します。</li>
-        <li>用紙の検索語は端末内で検索に使い、計測には結果の有無を送ります。ラベルの本文や画像、PDFは作成・編集・出力のために、フォームの回答や返信用メールアドレスはお問い合わせ対応のために扱います。計測に送信する項目は、上記のSDKによる自動収集と操作・結果の情報です。</li>
-      </ul>
-      <p>運営者は計測データをアプリの改善に利用します。Google Analyticsの広告パーソナライズは無効に設定しています。</p>
-      <p><a href="https://support.google.com/firebase/answer/6318039?hl=ja">Firebaseのデータ収集について</a>、<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによるデータの利用について</a></p>
-    </section>
+    <h2 id="analytics">利用状況の分析</h2>
+    <p>運営者は、機能の改善や用紙・見本の拡充、利用制限や広告の影響の分析のため、アプリの起動時からGoogle Analytics for Firebaseを利用します。Googleに送信する情報には次のものがあります。</p>
+    <ul>
+      <li>アプリの起動、利用時間、端末の機種、OS、アプリのバージョン、アプリのインストール単位の識別子など。GoogleはIPアドレスからおおよその地域を推定します。</li>
+      <li>表示した画面、用紙検索の結果の有無、内蔵用紙のメーカー・公開品番、手動登録用紙かどうか、作成方法、選択・適用した見本、編集機能、書体・イラストの識別子など</li>
+      <li>デザイン案の用途、用途の判定方法、例文の識別子、候補数、未収録のイラスト指定の有無、無料利用回数、利用上限への到達とその後の利用操作</li>
+      <li>シートへの配置、印刷位置の補正、印刷プレビューの表示、PDF生成の方法・成否、問い合わせフォームや商品リンクを開いたこと</li>
+      <li>契約状態、Pro画面を開いた経路、表示・選択したプラン、購入・復元の操作と結果、広告確認時の選択、広告の読み込み・表示・終了・表示を見送った理由など</li>
+    </ul>
+    <p>アプリが独自に記録する分析イベントには、入力した文章や用紙の検索語、氏名・住所などのラベル本文、画像、PDF、作品名、問い合わせの回答、購入金額や注文番号を含めません。GoogleのSDKが別途、アプリ内購入や広告に関するイベントを自動収集する場合があります。Google Analyticsの広告パーソナライズは無効に設定しています。</p>
+    <p><a href="https://firebase.google.com/support/privacy?hl=ja">Firebaseのプライバシーとセキュリティ</a> ／ <a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a></p>
+
+    <h2 id="diagnostics">不具合の調査</h2>
+    <p>アプリの異常終了やエラーの原因を調べるため、Firebase Crashlyticsを利用します。障害が起きた箇所を示す情報、エラーの種類、端末・OS・アプリの情報、インストール識別子、障害発生前の操作履歴などがGoogleに送信される場合があります。アプリからFlutterのエラーを報告する際は、入力内容やファイルのパスが含まれ得るエラーメッセージ本文を除いています。</p>
+    <p><a href="https://firebase.google.com/support/privacy?hl=ja">Firebaseのデータの取り扱い</a> ／ <a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a></p>
+
+    <h2 id="subscriptions">購入と契約の管理</h2>
+    <p>Proプランの決済と定期購入の管理には、AppleのApp StoreまたはGoogle Playを利用します。支払い情報はご利用のストアで取り扱われ、運営者が本アプリを通じてクレジットカード番号を取得することはありません。</p>
+    <p>購入の有無を確認し、契約の更新・失効や購入の復元を反映するため、無料プランを含めてRevenueCatを利用します。アプリの起動時や購入・復元時などに、RevenueCatが発行する匿名の利用者識別子、端末やアプリの情報、購入した商品の識別子、取引情報、購入履歴や有効期限などがRevenueCatに送信されます。運営者はこれらの情報を利用権の管理、売上の確認、購入に関する問い合わせへの対応に利用します。</p>
+    <p><a href="https://www.revenuecat.com/privacy/">RevenueCatのプライバシーポリシー（英語）</a> ／ <a href="https://www.apple.com/jp/legal/privacy/jp/">Appleのプライバシーポリシー</a> ／ <a href="https://policies.google.com/privacy?hl=ja">Google Playに適用されるGoogleのプライバシーポリシー</a></p>
+
+    <h2 id="ads">広告の配信</h2>
+    <p>無料プランでは、シート配置画面でGoogle AdMobの広告を事前に読み込み、印刷プレビューを開く際に全画面広告を表示する場合があります。広告が表示されない場合にも、読み込み時に通信が発生することがあります。</p>
+    <p>本アプリはパーソナライズしない広告をリクエストします。広告の配信、表示頻度の管理、効果測定、不正防止、障害の調査のため、IPアドレス、おおよその地域、端末やアプリの情報、識別子、広告の表示・操作、診断情報などがGoogleに送信される場合があります。</p>
+    <p><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによる情報の利用</a> ／ <a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a></p>
+
+    <h2 id="amazon">Amazonの商品リンク</h2>
+    <p>本アプリはAmazonアソシエイト・プログラムに参加しています。商品リンクを開くと、商品識別子と紹介元を示すタグを含むURLにアクセスし、IPアドレスなどの通信情報がAmazonに伝わります。対象商品の購入により、運営者が紹介料を受け取ることがあります。</p>
+    <p><a href="https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon.co.jpプライバシー規約</a></p>
 
     <section aria-labelledby="feedback">
       <h2 id="feedback">お問い合わせ・不具合報告</h2>
@@ -168,23 +202,26 @@
         <li>端末内のアプリデータは、端末の設定でアプリとそのデータを削除することで消去できます。保存・共有したPDFや端末のバックアップは、保存先や端末の設定で管理してください。</li>
         <li>問い合わせ情報は、対応と関連する調査に必要な期間保管し、その目的を終えた情報は法令上必要な場合を除いて削除します。問い合わせ情報へのアクセスは対応に必要な範囲に限定します。</li>
         <li>Google Analyticsの利用者単位・イベント単位のデータは、Google Analyticsで設定するデータ保持期間に従って管理します。集計レポートにはGoogle Analyticsの別の保持条件が適用されます。</li>
+        <li>端末からアプリを削除しても、ストアでの定期購入は解約されず、各サービスに送信済みの情報も自動では削除されません。購入記録、診断情報、広告関連の情報の保管や削除は、各サービスの規定と適用法令に従います。</li>
       </ul>
-      <p>GoogleやGitHubのサービスを利用する際、情報が日本国外のサーバーで処理される場合があります。法令に基づく開示が必要な場合は、必要な範囲で対応します。</p>
+      <p>運営者は、利用者の情報を共有する外部サービスについて、本ポリシーおよび適用される法令で求められるものと同等以上の情報保護が確保されることを確認します。</p>
+      <p>上記の外部サービスを利用する際、情報が日本国外のサーバーで処理される場合があります。法令に基づく開示が必要な場合は、必要な範囲で対応します。</p>
       <p><a href="https://support.google.com/analytics/answer/7667196?hl=ja">Google Analyticsのデータ保持について</a></p>
     </section>
 
     <section aria-labelledby="contact">
       <h2 id="contact">運営者・問い合わせ窓口</h2>
-      <dl>
-        <dt>運営者</dt>
-        <dd><mark class="editable">水上 貴晶</mark></dd>
-      </dl>
+      <p>運営者はTakamasa Mizukamiです。</p>
       <p>情報の取り扱いに関するご相談や、保有する個人情報の開示・訂正・利用停止・削除などのご請求は、<a href="https://docs.google.com/forms/d/e/1FAIpQLScHvxh0zU1ya28HcLYntIRf9JWktEP8ghNXD-1K11YdcW9pCg/viewform">ご質問・ご要望フォーム</a>へお送りください。ご請求の際は、ご希望の手続きと返信先をお知らせください。必要に応じてご本人であることを確認し、法令に従って対応します。</p>
     </section>
 
+    <p>本ポリシーの変更はこのページに掲載し、重要な変更は事前にお知らせします。</p>
+
     <footer>
-      <p>本ポリシーの変更は、このページに掲載します。</p>
-      <p>公開日 <mark class="editable">2026年11月27日</mark></p>
+      <p>運営者　Takamasa Mizukami</p>
+      <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScHvxh0zU1ya28HcLYntIRf9JWktEP8ghNXD-1K11YdcW9pCg/viewform">ご質問・ご要望フォーム</a>　<a href="../Terms/index.html">利用規約</a></p>
+      <p>初回公開日　2026年11月27日</p>
+      <p>改定日　2026年12月20日</p>
     </footer>
   </main>
 </body>
