@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <title>コイン灯台 プライバシーポリシー</title>
+  <meta name="description" content="コイン灯台のプライバシーポリシーです。">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+      color: #17212b;
+      background: #f2f5f7;
+    }
+
+    body {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    main {
+      box-sizing: border-box;
+      width: min(100% - 32px, 760px);
+      margin: 32px auto;
+      padding: clamp(24px, 5vw, 48px);
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 28px rgb(16 35 50 / 8%);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      line-height: 1.35;
+    }
+
+    h2 {
+      margin: 2.2em 0 0.6em;
+      padding-bottom: 0.3em;
+      border-bottom: 1px solid #dce4e8;
+      font-size: 1.25rem;
+      line-height: 1.5;
+    }
+
+    h3 {
+      margin: 1.5em 0 0.4em;
+      font-size: 1.05rem;
+    }
+
+    p,
+    ul {
+      margin: 0.7em 0;
+    }
+
+    ul {
+      padding-left: 1.5em;
+    }
+
+    li + li {
+      margin-top: 0.45em;
+    }
+
+    a {
+      color: #006b7c;
+      overflow-wrap: anywhere;
+    }
+
+    .summary {
+      margin: 1.5em 0;
+      padding: 16px 18px;
+      background: #edf8fa;
+      border-left: 4px solid #16879a;
+      border-radius: 8px;
+    }
+
+    .meta,
+    footer {
+      color: #52616c;
+      font-size: 0.92rem;
+    }
+
+    footer {
+      margin-top: 3em;
+      padding-top: 1.25em;
+      border-top: 1px solid #dce4e8;
+    }
+
+    @media (max-width: 520px) {
+      main {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>プライバシーポリシー</h1>
+      <p class="meta">コイン灯台 (iOS / Android)</p>
+      <p><a href="../en/" hreflang="en" lang="en">English version</a> · <a href="../../Terms/ja/">利用規約</a></p>
+    </header>
+
+    <p class="summary">歩数連携は任意です。歩数やゲームのセーブデータは端末に保存します。歩数連携の有無にかかわらず、本アプリは利用状況や不具合、性能に関する情報をGoogleのFirebaseに送信します。ゲームで投入したコインの枚数は計測しますが、歩数、歩いて獲得した枚数、所持枚数は送信しません。</p>
+    <p>コイン灯台 開発者（以下「運営者」といいます）は、iOS・Android向けの「コイン灯台」（試遊版を含み、以下「本アプリ」といいます）と、このサイトやお問い合わせ窓口で取り扱う情報について、以下のとおり説明します。</p>
+
+    <h2>1. 歩数の読み取りと利用目的</h2>
+    <p>本アプリは、散歩を続けるきっかけを作り、日々の歩数を振り返れるようにするため、許可をいただいた場合に限り、iOSではAppleのヘルスケア（HealthKit）、AndroidではHealth Connectから対象期間の歩数の合計を読み取ります。読み取る健康情報は歩数のみで、連携先への書き込みは行いません。</p>
+    <p>初回は、連携した日の現地時間の午前0時以降が対象です。インストール前でも同じ日の歩数は含みます。前日以前は対象外です。その後は、起動時、アプリに戻ったとき、歩数を再確認したときなどに、アプリを開かなかった期間の歩数も取得可能な範囲で読み取ります。記録の遅れに対応するため、直近の期間を再確認することがあります。</p>
+    <p>歩数は、日別の記録、直近7日間のグラフや累計の表示、コインへの換算（現在は5歩で1枚）、端数の繰り越し、重複付与の防止に利用します。歩数の読み取りを許可しなくても、初回の50枚で遊べます。</p>
+    <p>歩数や歩行履歴を運営者のサーバー、Firebase、BigQueryに送信せず、販売や第三者への提供も行いません。健康情報を広告、マーケティング、利用者の追跡、信用評価、保険料の算定に利用しません。</p>
+
+    <h2>2. 端末に保存する情報</h2>
+    <ul>
+      <li>歩数とゲームの記録を正しく集計するため、連携開始時刻、同期の範囲、日別歩数、換算済みの歩数、端数、獲得・投入枚数、スコア、ジャックポット回数を保存します。</li>
+      <li>プレイを再開できるよう、所持コイン、盤面、抽選・払い出しの状態、航海の進み具合、ポストカードと開封状態、音量や初回案内の設定を保存します。</li>
+      <li>端末の言語、時刻、タイムゾーンを表示と日付の区切りに使い、時差の変更を記録します。継続利用の集計のため、ビルド区分ごとに計測開始後の初回利用日も保存します。</li>
+    </ul>
+    <p>これらの記録は端末のアプリ専用領域に保存します。アカウントや独自のクラウド同期はありません。iOSではセーブ用フォルダをバックアップの対象外に設定し、Androidではアプリの自動バックアップを無効にしています。端末間のデータ移行や復元は保証できません。</p>
+
+    <h2>3. Firebaseによる計測とGoogleへの送信</h2>
+    <p>本アプリはGoogle LLCの次のサービスを起動時から使用します。端末の機種、OS、アプリのバージョン、利用日時、インストールやセッションを区別する識別子などが処理されます。通信時にGoogleがIPアドレスを受け取り、おおよその地域の推定に使う場合があります。本アプリはGPSによる位置情報を求めません。</p>
+
+    <h3>Google Analytics for Firebase（GA4）とBigQuery</h3>
+    <p>どの機能が使われ、どれくらい継続して遊ばれているかを把握し、ゲームや記録画面を改善するため、次の情報を計測します。</p>
+    <ul>
+      <li>起動や復帰、セッション、利用時間、画面の表示、言語、端末やアプリの情報、アプリインスタンスIDなどの仮名の識別子</li>
+      <li>ゲーム画面、歩数・航海タブ、設定、遊び方などの表示、週間グラフの棒を選んだ操作、本編でタップ・長押しにより投入した枚数と操作方法、ジャックポットの当選</li>
+      <li>開発版・配信版の区分、一部のイベントにおける端末の現地利用日と計測開始後の初回利用日からの経過日数</li>
+    </ul>
+    <p>例えば、歩数タブを開いたことやグラフを操作したことは記録しますが、グラフで選んだ日付やその日の歩数は送りません。歩数の連携状態、歩いて獲得したコイン枚数、所持枚数、当選報酬の額も計測項目に含めません。</p>
+    <p>GA4のイベントデータは、Google CloudのBigQueryにも出力します。仮名の識別子を用いて再訪や利用状況を集計し、運営者が手元に保存する集計結果は、OSや初回利用日別の利用者数、継続利用者数などの統計に限ります。</p>
+
+    <h3>Firebase Crashlytics</h3>
+    <p>クラッシュや不具合の原因を調べるため、発生日時、例外の種類、スタックトレース、診断ログ、直前の操作履歴、端末の状態、インストールIDやセッションIDなどを送信します。アプリ独自のエラー報告には、例外本文やセーブデータを添付しません。</p>
+
+    <h3>Firebase Performance Monitoring</h3>
+    <p>起動や画面表示の遅れを調べるため、起動時間、セーブ読み込み開始から盤面の初回表示までの時間と結果、処理時間、端末のリソース使用状況、ネットワークの種類、通信先URLのパターン、応答時間、応答コード、データ量などを計測することがあります。</p>
+    <p>歩数、歩行履歴、セーブデータやお問い合わせ本文を、独自のイベント、エラーログ、性能計測に含めません。広告識別子（IDFA、Android広告ID）を使わない構成とし、取得した情報を広告配信、広告のパーソナライズや他社アプリ・サイトをまたぐ追跡には利用しません。</p>
+
+    <h2>4. お問い合わせとその他の外部サービス</h2>
+
+    <h3>Googleフォームと返信メール</h3>
+    <p>匿名でご意見を送れます。返信をご希望の場合のみメールアドレスを入力してください。氏名、歩数、健康情報、その他の不要な個人情報は記入しないでください。</p>
+    <p>アプリ内からフォームを開くと、取得できた機種名または型番、OS名とバージョン、アプリのバージョンとビルド番号が「ご利用環境」に事前入力されます。これらはURLに含まれるため、回答を送信しなくても、開いた時点でGoogleに伝わります。端末に付けた名前や端末固有の識別番号は含めません。このページのリンクには事前入力情報を含めていません。</p>
+    <p>送信した回答はGoogleフォームで運営者が受け取り、ご意見の確認、返信、不具合の調査、サービスの改善に利用します。返信にはメールサービスを利用します。</p>
+
+    <h3>配信とウェブサイト</h3>
+    <p>App StoreやGoogle Playでの配信には各ストアの方針が適用されます。TestFlightで試遊する場合、Appleが招待先のメールアドレス、利用状況、クラッシュ情報や送信したフィードバックなどを取り扱い、運営者と共有することがあります。運営者は試遊の管理と改善に利用します。</p>
+    <p>本サイトはGitHub Pagesで公開しています。ページの閲覧時に、GitHubがセキュリティのためにIPアドレスなどのアクセス情報を処理する場合があります。</p>
+
+    <h2>5. 保存期間</h2>
+    <ul>
+      <li>端末内のセーブデータは、アプリやそのデータを削除するまで保存します。直近7日間の表示期間を過ぎた後も、累計の計算などに日別記録を使います。</li>
+      <li>GA4のユーザー単位・イベント単位のデータ保持期間は14か月に設定しています。ユーザーデータの保持期間は新たな利用により更新される場合があります。標準の集計レポートにはこの期間は適用されません。</li>
+      <li>BigQueryのサンドボックスでは、エクスポート先のテーブルは作成から60日で失効します。個別の識別子を含まない集計結果は、利用傾向の比較や改善に必要な期間、別途保存します。</li>
+      <li>Crashlyticsでは、クラッシュのスタックトレースなどと関連識別子について、Googleが90日間保持した後に削除処理を開始します。</li>
+      <li>Performance Monitoringでは、IPアドレスに関連するイベントは30日間、インストールに関連する情報と識別情報を除いた性能データは60日間保持した後に、Googleが削除処理を開始します。</li>
+      <li>お問い合わせ内容、返信メールや試遊に関する情報は、対応、調査や法令上の義務に必要な期間だけ保管し、不要になった時点で削除します。</li>
+    </ul>
+
+    <h2>6. 情報の共有と安全管理</h2>
+    <p>運営者は利用者の情報を販売しません。本ポリシーに記載したサービスの利用、必要な取扱いの委託、法令に基づく対応や人の生命・身体・財産の保護など、適用法令で認められる範囲に限り情報を共有します。</p>
+    <p>運営者は取得する情報を目的に必要な範囲に絞り、管理画面や回答へのアクセスを制限します。外部サービスの提供者や委託先が、日本や利用者の居住国以外の国・地域で情報を処理、保存する場合があります。各サービスの取扱いは以下で確認できます。</p>
+    <ul>
+      <li><a href="https://firebase.google.com/support/privacy?hl=ja" rel="external noreferrer">Firebaseのプライバシーとセキュリティ</a></li>
+      <li><a href="https://support.google.com/analytics/answer/7667196?hl=ja" rel="external noreferrer">Google アナリティクスのデータ保持</a></li>
+      <li><a href="https://docs.cloud.google.com/bigquery/docs/sandbox?hl=ja" rel="external noreferrer">BigQueryサンドボックスの制限</a></li>
+      <li><a href="https://policies.google.com/privacy?hl=ja" rel="external noreferrer">Googleのプライバシーポリシー</a></li>
+      <li><a href="https://www.apple.com/jp/legal/privacy/" rel="external noreferrer">Appleのプライバシーポリシー</a></li>
+      <li><a href="https://testflight.apple.com/" rel="external noreferrer">AppleのTestFlightについて</a></li>
+      <li><a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement" rel="external noreferrer">GitHubのプライバシーステートメント</a></li>
+    </ul>
+
+    <h2>7. 情報の管理・削除と利用者の権利</h2>
+    <ul>
+      <li>歩数の読み取りは、iOSのヘルスケアまたはAndroidのHealth Connectでいつでも取り消せます。取り消すと新たな読み取りは止まります。すでに保存した記録やコインは自動では削除されません。</li>
+      <li>アプリ内の記録は、端末からアプリとそのデータを削除すると消去できます。連携先にある元の歩数は消えません。元の歩数の管理や削除は各サービスで行ってください。</li>
+      <li>歩数の許可とFirebaseの計測は別です。現行版ではFirebaseの計測が初期状態から有効で、アプリ内で計測を停止する設定はありません。本アプリを削除すると、この端末の本アプリからの新たな送信は止まります。送信済みの情報は直ちには消去されません。</li>
+    </ul>
+    <p>適用法令に基づく開示、訂正、削除、利用停止、同意の撤回などのご相談は、下記の窓口で受け付けます。対応に必要な範囲でご本人の確認をお願いする場合があります。運営者は端末内の記録を遠隔で参照・削除できません。アカウントがないため、Firebaseの仮名データとご本人を照合できない場合があります。</p>
+
+    <h2>8. 本ポリシーの変更</h2>
+    <p>機能、利用サービス、法令などの変更に応じて本ポリシーを改定する場合があります。重要な変更はアプリ内または本サイトでお知らせし、適用開始日を明示します。</p>
+
+    <h2>9. 運営者とお問い合わせ</h2>
+    <p>コイン灯台 開発者へのご質問やご請求は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSf0cgECr1tq9vIttT1jO8ouFSSxCfCw0K5I9g-iXZzSYY1CmQ/viewform" rel="external noreferrer">お問い合わせフォーム（Googleフォーム）</a>からお送りください。</p>
+
+    <footer>
+      <p><a href="../en/" hreflang="en" lang="en">English version</a> · <a href="../../Terms/ja/">利用規約</a></p>
+      <p>制定日：<time datetime="2026-12-31">2026年12月31日</time></p>
+    </footer>
+  </main>
+</body>
+
+</html>

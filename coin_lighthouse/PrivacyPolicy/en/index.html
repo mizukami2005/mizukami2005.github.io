@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Coin Lighthouse Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Coin Lighthouse.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #17212b;
+      background: #f2f5f7;
+    }
+
+    body {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    main {
+      box-sizing: border-box;
+      width: min(100% - 32px, 760px);
+      margin: 32px auto;
+      padding: clamp(24px, 5vw, 48px);
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 28px rgb(16 35 50 / 8%);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      line-height: 1.35;
+    }
+
+    h2 {
+      margin: 2.2em 0 0.6em;
+      padding-bottom: 0.3em;
+      border-bottom: 1px solid #dce4e8;
+      font-size: 1.25rem;
+      line-height: 1.5;
+    }
+
+    h3 {
+      margin: 1.5em 0 0.4em;
+      font-size: 1.05rem;
+    }
+
+    p,
+    ul {
+      margin: 0.7em 0;
+    }
+
+    ul {
+      padding-left: 1.5em;
+    }
+
+    li + li {
+      margin-top: 0.45em;
+    }
+
+    a {
+      color: #006b7c;
+      overflow-wrap: anywhere;
+    }
+
+    .summary {
+      margin: 1.5em 0;
+      padding: 16px 18px;
+      background: #edf8fa;
+      border-left: 4px solid #16879a;
+      border-radius: 8px;
+    }
+
+    .meta,
+    footer {
+      color: #52616c;
+      font-size: 0.92rem;
+    }
+
+    footer {
+      margin-top: 3em;
+      padding-top: 1.25em;
+      border-top: 1px solid #dce4e8;
+    }
+
+    @media (max-width: 520px) {
+      main {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Coin Lighthouse (iOS / Android)</p>
+      <p><a href="../ja/" hreflang="ja" lang="ja">日本語版</a> · <a href="../../Terms/en/">Terms of Use</a></p>
+    </header>
+
+    <p class="summary">Linking your steps is optional. Your device stores your step history and saved game. Whether or not you link steps, the App sends usage, error and performance data to Google’s Firebase. It measures how many coins you insert in the main game, but does not send your step counts, the number of coins earned by walking or your balance.</p>
+    <p>This policy explains how Coin Lighthouse Developer (the “Developer”) handles information in Coin Lighthouse for iOS and Android (the “App”), including beta versions, on this site and when you contact the Developer.</p>
+
+    <h2>1. How the App reads and uses steps</h2>
+    <p>To encourage regular walks and help you review your activity, the App reads step totals for specific periods from Apple Health via HealthKit on iOS or Health Connect on Android, only with your permission. Steps are the only health data it reads. It does not write data back to either service.</p>
+    <p>The first sync starts at local midnight on the day you first connect. This includes earlier steps on that day, even before installation, and excludes previous days. When you open or resume the App or request a refresh, it reads available counts for unsynced periods, including days you did not open it. It may recheck recent periods to account for delayed records.</p>
+    <p>The App uses your steps to keep daily records, display a seven-day chart and cumulative totals, award coins (currently one per five steps), carry over unused steps and prevent duplicate awards. You can play with the initial 50 coins without granting access.</p>
+    <p>The App does not send step counts or walking history to a server operated by the Developer, Firebase or BigQuery. The Developer does not sell or share these health records with third parties or use them for advertising, marketing, tracking, credit assessments or insurance pricing.</p>
+
+    <h2>2. Information stored on your device</h2>
+    <ul>
+      <li>To keep accurate records, the App stores when you linked steps, sync periods, daily steps, steps already credited, unused steps, coins earned and spent, scores and jackpot counts.</li>
+      <li>To resume play, the App saves your coin balance, board, spin and payout status, voyage progress, postcards and their opened status, sound preferences and tutorial status.</li>
+      <li>The App uses your device language, clock and time zone for display and daily records. It saves changes in time offset and, for retention analysis, the first day of measured use for each build type.</li>
+    </ul>
+    <p>These records are kept in the App’s private storage on your device. There is no user account or in-app cloud sync. The App marks its save folder for exclusion from iOS backups and disables automatic app backups on Android. Transfer or recovery of saved data is not guaranteed.</p>
+
+    <h2>3. Firebase measurement and data sent to Google</h2>
+    <p>The App uses the following Google LLC services from startup. They process information such as device model, operating system, app version, timestamps and identifiers for installations and sessions. Google receives an IP address during communication and may use it to infer an approximate region. The App does not request GPS location.</p>
+
+    <h3>Google Analytics for Firebase (GA4) and BigQuery</h3>
+    <p>The Developer uses these measurements to understand which features people use, how often they return and how to improve the game and the records screens.</p>
+    <ul>
+      <li>Launches and returns to the foreground, sessions, engagement time, screen views, language, device and app information, and pseudonymous identifiers such as the app instance ID.</li>
+      <li>Views of the game, Steps and Voyage tabs, settings and instructions, selection of a weekly chart bar, the number of coins you insert in the main game by tap or long press, the input method and jackpot wins.</li>
+      <li>Build type and, for some events, the local date of use and the number of days since the first measured use.</li>
+    </ul>
+    <p>For example, the App records that you opened the Steps tab or tapped the chart, but does not send the date you selected or that day’s step count. Measurements also exclude step-link status, coins earned from steps, your balance and the size of a prize.</p>
+    <p>GA4 event data is also exported to Google Cloud’s BigQuery. The Developer uses pseudonymous identifiers there to measure return visits and usage. Only aggregate results, such as user counts and returning user counts by operating system and first-use date, are saved locally by the Developer.</p>
+
+    <h3>Firebase Crashlytics</h3>
+    <p>To diagnose crashes and errors, the App sends timestamps, error types, stack traces, diagnostic logs, recent interactions, device state, installation IDs and session IDs. The App’s own error reports do not attach exception messages or saved game data.</p>
+
+    <h3>Firebase Performance Monitoring</h3>
+    <p>To investigate delays, the App may measure startup time, the time and outcome from loading a save to the first board display, processing times, resource usage, network type, URL patterns, response times, status codes and data volumes.</p>
+    <p>Custom events, error logs and performance traces exclude step counts, walking history, saved game files and support messages. The App is configured to avoid using advertising identifiers (IDFA and Android advertising ID). The Developer does not use the data for advertising, ad personalization or tracking across other companies’ apps or websites.</p>
+
+    <h2>4. Contact and other external services</h2>
+
+    <h3>Google Forms and email replies</h3>
+    <p>You can send feedback anonymously. Enter an email address only if you would like a reply. Please leave out your name, step count, health information and other unnecessary personal information.</p>
+    <p>When you open the form from the App, available device model information, OS name and version, app version and build number are prefilled. They are included in the URL, so Google receives them when the form opens, even if you never submit it. The URL does not include your personal device name or a unique device identifier. The links on this site do not prefill device details.</p>
+    <p>The Developer receives submitted responses through Google Forms and uses them to review feedback, reply, investigate problems and improve the App. Replies are sent through email services.</p>
+
+    <h3>Distribution and website hosting</h3>
+    <p>The App Store and Google Play apply their own policies to distribution. If you test through TestFlight, Apple may process and share your invitation email address, usage data, crash reports and feedback you submit with the Developer to manage the beta and improve the App.</p>
+    <p>GitHub Pages hosts this site. When you visit, GitHub may process access information such as your IP address for security purposes.</p>
+
+    <h2>5. Retention periods</h2>
+    <ul>
+      <li>Saved data stays on your device until you delete the App or its data. Daily records are kept for purposes such as cumulative totals beyond the seven days visible in the chart.</li>
+      <li>GA4 retention for user-level and event-level data is set to 14 months. New activity may reset the retention period for user data. This setting does not apply to standard aggregate reports.</li>
+      <li>In the BigQuery sandbox, exported tables expire 60 days after creation. Aggregate results without individual identifiers are kept separately for as long as needed to compare usage trends and improve the App.</li>
+      <li>Google begins deleting Crashlytics data such as crash stack traces and associated identifiers after 90 days.</li>
+      <li>For Performance Monitoring, Google begins deletion after 30 days for events linked to IP addresses and after 60 days for installation-related and de-identified performance data.</li>
+      <li>The Developer keeps form responses, email correspondence and beta testing information only as long as needed for support, investigations or legal obligations, then deletes them.</li>
+    </ul>
+
+    <h2>6. Sharing and safeguards</h2>
+    <p>The Developer does not sell user information. Sharing is limited to the services described here, necessary service providers, compliance with legal obligations and circumstances such as protecting life, safety or property, as permitted by applicable law.</p>
+    <p>The Developer limits collection to what is needed for the stated purposes and restricts access to administrative consoles and form responses. Service providers and their contractors may process and store data outside Japan or your country of residence. The following resources explain their practices.</p>
+    <ul>
+      <li><a href="https://firebase.google.com/support/privacy" rel="external noreferrer">Privacy and Security in Firebase</a></li>
+      <li><a href="https://support.google.com/analytics/answer/7667196?hl=en" rel="external noreferrer">Google Analytics data retention</a></li>
+      <li><a href="https://docs.cloud.google.com/bigquery/docs/sandbox" rel="external noreferrer">BigQuery sandbox limits</a></li>
+      <li><a href="https://policies.google.com/privacy?hl=en" rel="external noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://www.apple.com/legal/privacy/" rel="external noreferrer">Apple Privacy Policy</a></li>
+      <li><a href="https://testflight.apple.com/" rel="external noreferrer">About Apple TestFlight</a></li>
+      <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="external noreferrer">GitHub General Privacy Statement</a></li>
+    </ul>
+
+    <h2>7. Your choices, deletion and rights</h2>
+    <ul>
+      <li>You can revoke step access in Apple Health or Health Connect at any time. This stops future reads. It does not automatically delete records or coins already saved.</li>
+      <li>To erase local records, delete the App and its data from your device. This does not erase the original step records. Manage or delete those in the health service itself.</li>
+      <li>Step permission is separate from Firebase measurement. Measurement is enabled by default in this version and there is no in-app switch to turn it off. Deleting the App stops new transmissions from this installation. It does not immediately erase information already sent.</li>
+    </ul>
+    <p>Use the contact form below to ask about access, correction, deletion, restriction of use, withdrawal of consent or other rights under applicable law. The Developer may need to verify your identity to respond. The Developer cannot remotely access or delete local records. Without user accounts, it may be impossible to match pseudonymous Firebase data to you.</p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>The Developer may update this policy to reflect changes in features, services or laws. Material changes and their effective date will be announced in the App or on this site.</p>
+
+    <h2>9. Developer and contact</h2>
+    <p>To contact Coin Lighthouse Developer with questions or requests, use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0cgECr1tq9vIttT1jO8ouFSSxCfCw0K5I9g-iXZzSYY1CmQ/viewform" rel="external noreferrer">contact form (Google Forms, in Japanese)</a>.</p>
+
+    <footer>
+      <p><a href="../ja/" hreflang="ja" lang="ja">日本語版</a> · <a href="../../Terms/en/">Terms of Use</a></p>
+      <p>Established on <time datetime="2026-12-31">December 31, 2026</time></p>
+    </footer>
+  </main>
+</body>
+
+</html>
